@@ -21,11 +21,11 @@ if (file_exists($envFile)) {
 
 // Configuración de la base de datos
 // Soporta formato Laravel/Laragon
-define('DB_HOST', $_ENV['DB_HOST'] ?? getenv('DB_HOST') ?: '127.0.0.1');
+define('DB_HOST', $_ENV['DB_HOST'] ?? getenv('DB_HOST') ?: 'localhost');
 define('DB_PORT', $_ENV['DB_PORT'] ?? getenv('DB_PORT') ?: '3306');
-define('DB_NAME', $_ENV['DB_DATABASE'] ?? getenv('DB_DATABASE') ?: 'epiz_32816441_hmedico');
-define('DB_USER', $_ENV['DB_USERNAME'] ?? getenv('DB_USERNAME') ?: 'root');
-define('DB_PASS', $_ENV['DB_PASSWORD'] ?? getenv('DB_PASSWORD') ?: '');
+define('DB_NAME', $_ENV['DB_DATABASE'] ?? getenv('DB_DATABASE') ?: 'u221495434_hmedico');
+define('DB_USER', $_ENV['DB_USERNAME'] ?? getenv('DB_USERNAME') ?: 'u221495434_hadmin');
+define('DB_PASS', $_ENV['DB_PASSWORD'] ?? getenv('DB_PASSWORD') ?: 'Hmedico2026');
 
 /**
  * Obtener conexión a la base de datos
